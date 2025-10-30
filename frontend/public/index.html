@@ -1,0 +1,30 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>AI Trade Sentiment Screener</title>
+<meta name = "viewport" content = "width=device-width, initial-scale=1">
+<style>
+  body { font: 15px system-ui; margin: 20px; max-width: 860px }
+  input, button { font: inherit; padding: 8px 10px }
+  table { border-collapse: collapse; width: 100%; margin-top: 14px }
+  th, td { padding: 8px; border-bottom: 1px solid #eee; text-align: left }
+  .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:12px }
+  .Bullish { background:#e6ffed; color:#046d1f }
+  .Bearish { background:#ffe6e6; color:#a00000 }
+  .Neutral { background:#eef2f7; color:#3a3a3a }
+</style>
+
+
+
+<h1>AI Trade Sentiment Screener</h1>
+<p>Type a ticker (e.g. AAPL, TSLA) to get an analysis of the last 7 days of headlines.</p>
+
+
+<form id="f">
+  <input id="ticker" placeholder="Ticker (e.g. AAPL)" required>
+  <select id="days">
+    <option value="3">3d</option>
+    <option value="7" selected>7d</option>
+    <option value="14">14d</option>
+  </select>
+  <button>Analyze</button>
+</form>
